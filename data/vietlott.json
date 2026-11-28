@@ -89,6 +89,21 @@
    "source": "xskt.com.vn",
    "fetchedAt": "2026-11-26T21:48:27Z",
    "bonus": 32
+  },
+  {
+   "draw": 1430,
+   "date": "28-11-2026",
+   "nums": [
+    4,
+    27,
+    37,
+    39,
+    42,
+    49
+   ],
+   "source": "xskt.com.vn",
+   "fetchedAt": "2026-11-28T20:26:45Z",
+   "bonus": 23
   }
  ],
  "645": [
@@ -179,13 +194,13 @@
  ],
  "meta": {
   "655": {
-   "lastRun": "2026-11-27T22:47:25Z",
+   "lastRun": "2026-11-28T20:26:45Z",
    "result": "ok",
-   "lastDraw": 1429,
-   "message": "Chưa có kỳ mới"
+   "lastDraw": 1430,
+   "message": "Đã thêm kỳ #1430"
   },
   "645": {
-   "lastRun": "2026-11-27T22:47:25Z",
+   "lastRun": "2026-11-28T20:26:45Z",
    "result": "ok",
    "lastDraw": 1594,
    "message": "Chưa có kỳ mới"
