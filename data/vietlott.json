@@ -219,20 +219,34 @@
    ],
    "source": "xskt.com.vn",
    "fetchedAt": "2026-11-29T20:46:50Z"
+  },
+  {
+   "draw": 1596,
+   "date": "02-12-2026",
+   "nums": [
+    4,
+    15,
+    29,
+    36,
+    39,
+    40
+   ],
+   "source": "xskt.com.vn",
+   "fetchedAt": "2026-12-02T12:33:09Z"
   }
  ],
  "meta": {
   "655": {
-   "lastRun": "2026-12-02T11:05:22Z",
+   "lastRun": "2026-12-02T12:33:09Z",
    "result": "ok",
    "lastDraw": 1431,
-   "message": "Đã thêm kỳ #1431"
+   "message": "Chưa có kỳ mới"
   },
   "645": {
-   "lastRun": "2026-12-02T11:05:22Z",
+   "lastRun": "2026-12-02T12:33:09Z",
    "result": "ok",
-   "lastDraw": 1595,
-   "message": "Chưa có kỳ mới"
+   "lastDraw": 1596,
+   "message": "Đã thêm kỳ #1596"
   }
  }
 }
